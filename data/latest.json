@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "fetchedAt": "2026-12-26T08:05:06.728Z",
+  "fetchedAt": "2026-12-26T15:26:15.428Z",
   "players": {
     "lizzie": {
       "displayName": "ᵂˢᴮŁìzzíeᵀᵀʚїɞ",
@@ -449,366 +449,366 @@
     "lizzie": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "jen": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "barrelroll": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "botlupitaa": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "dubs": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "btajordan": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "shloozyyy": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "allieontt": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "lazy": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "elusion": {
       "state": "stale",
       "lastSuccessAt": "2026-09-23T02:05:57.313Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 513
+      "failures": 514
     },
     "mysterious": {
       "state": "stale",
       "lastSuccessAt": "2026-11-06T22:35:20.933Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 150
+      "failures": 151
     },
     "dmo": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "ohitskatie": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "iinsanity": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "rina": {
       "state": "stale",
       "lastSuccessAt": "2026-09-24T00:06:49.123Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 513
+      "failures": 514
     },
     "bee": {
       "state": "waiting",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 513
+      "failures": 514
     },
     "envious": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "mello": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "glosznfv": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "burrtio": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "skrewwww": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "pink420": {
       "state": "waiting",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 513
+      "failures": 514
     },
     "gabett4": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "taz": {
       "state": "waiting",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 513
+      "failures": 514
     },
     "yoshi": {
       "state": "stale",
       "lastSuccessAt": "2026-10-16T20:19:30.120Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 258
+      "failures": 259
     },
     "kato": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "bri": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "i-s-b-s-55f10f5": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "mastrykurama-2e3b2e5": {
       "state": "waiting",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 283
+      "failures": 284
     },
     "i-love-toes-0046a1e": {
       "state": "waiting",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 257
+      "failures": 258
     },
     "wsb-female-dmo-4216d5b": {
       "state": "waiting",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 257
+      "failures": 258
     },
     "wsb-zyn-8bbd1fb": {
       "state": "waiting",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 257
+      "failures": 258
     },
     "wsbjd-70f4d6e": {
       "state": "waiting",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 257
+      "failures": 258
     },
     "dragz-ekitten-93d014e": {
       "state": "waiting",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 249
+      "failures": 250
     },
     "bta-ekitty-sky-57a33c9": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "n-f382df1": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "ttiplaynakedttv-da3011b": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "wsb-chris-5b705f5": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "wsb223-2105800": {
       "state": "waiting",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 225
+      "failures": 226
     },
     "keaa-e03b072": {
       "state": "waiting",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 214
+      "failures": 215
     },
     "eliwtw-673abdc": {
       "state": "waiting",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 207
+      "failures": 208
     },
     "wsbkays-goodboy-107e7ba": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "wsbkays-goodboy-47ace64": {
       "state": "waiting",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 207
+      "failures": 208
     },
     "wsbmamakay-tt-87a09c7": {
       "state": "waiting",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 207
+      "failures": 208
     },
     "tiktok-adhdfear-e7f4f94": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "wsbnostalgictt-54ca496": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "wsb-k3nny-tt-1e724d4": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "wsb-prodigy-tt-5d264c4": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "byaqku-e0baa47": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "changott-81bd35e": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "i-hate-zb-3f0c8a2": {
       "state": "stale",
       "lastSuccessAt": "2026-11-08T18:41:29.330Z",
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 142
+      "failures": 143
     },
     "ttv-itsstorm7770-913afab": {
       "state": "waiting",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-26T08:05:06.728Z",
+      "lastAttemptAt": "2026-12-26T15:26:15.428Z",
       "issue": "The stats service is temporarily unavailable. It will retry next hour.",
-      "failures": 168
+      "failures": 169
     }
   }
 }
